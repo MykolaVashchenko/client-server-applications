@@ -1,4 +1,7 @@
-package message.net;
+package message.net.crypto;
+
+import message.net.core.Buffer;
+import message.net.core.MessagePOJO;
 
 import java.nio.ByteBuffer;
 

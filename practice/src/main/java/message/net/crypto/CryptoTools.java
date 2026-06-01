@@ -1,4 +1,4 @@
-package message.net;
+package message.net.crypto;
 
 import javax.crypto.Cipher;
 import javax.crypto.spec.SecretKeySpec;

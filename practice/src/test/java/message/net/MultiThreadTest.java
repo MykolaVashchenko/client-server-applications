@@ -1,5 +1,7 @@
 package message.net;
 
+import message.net.core.MessagePOJO;
+import message.net.core.Store;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

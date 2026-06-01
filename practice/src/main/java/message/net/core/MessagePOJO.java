@@ -1,4 +1,4 @@
-package message.net;
+package message.net.core;
 
 public class MessagePOJO {
     private final byte bSrc;

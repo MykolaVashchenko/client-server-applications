@@ -1,4 +1,4 @@
-package message.net;
+package message.net.core;
 
 import java.util.LinkedList;
 import java.util.Queue;
