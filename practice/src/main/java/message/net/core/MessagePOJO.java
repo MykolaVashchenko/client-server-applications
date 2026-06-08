@@ -14,6 +14,12 @@ public class MessagePOJO {
     public static final int ADD_GROUP = 4;
     public static final int ADD_ITEM_TO_GROUP = 5;
     public static final int SET_PRICE = 6;
+    public static final int CREATE_PRODUCT = 7;
+    public static final int GET_PRODUCT = 8;
+    public static final int GET_ALL_PRODUCTS = 9;
+    public static final int UPDATE_PRODUCT = 10;
+    public static final int DELETE_PRODUCT = 11;
+    public static final int SEARCH_PRODUCTS = 12;
 
     public MessagePOJO(byte bSrc, long bPktId, int cType, int bUserId, String message) {
         if (message == null) {

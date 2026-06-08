@@ -1,7 +1,6 @@
-package message.net;
+package message.net.crypto;
 
 import message.net.core.MessagePOJO;
-import message.net.crypto.Encryptor;
 import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Test;
 
